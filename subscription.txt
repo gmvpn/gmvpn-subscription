@@ -1,5 +1,4 @@
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.102.218:443#13799@proxy_online_net
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@34.253.222.125:443#@filembad
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.247.235.173:443#13808@proxy_online_net
 vless://e22e58e8-6834-4d09-896f-b49e0099062c@DEONE.zqpm.ir:22421?security=reality&encryption=none&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&headerType=none&fp=chrome&type=tcp&sni=yahoo.com&sid=2efbb0033df59520#@ProxyMTProtoIR
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.77.84:443#13797@proxy_online_net
@@ -17,6 +16,7 @@ vless://c46844ba-1ee9-4592-8a40-dd220390f597@201.24.203.142:443?encryption=none&
 vless://55bd4521-3f45-4749-9855-6f37d0140984@48.102.204.17:2083?encryption=none&flow=xtls-rprx-vision&fp=&pbk=YgWl7PTPUyepnWLa9bAy7P5KJP2aAqhBZ8btviIqFEY&security=reality&sid=28dc0db9e90f71b4&sni=www.amd.com&type=tcp#%F0%9F%92%A042@oneclickvpnkeys
 vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?security=tls&sni=it.amplik.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=grpc&serviceName=grpc&mode=gun#07%20%F0%9F%87%AA%F0%9F%87%BA%2010%20%E2%80%A2%20%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%20%D0%B3%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BE%D0%BA%20%237%20%7C%20mega%20vpn%20%40vpnsmegabot
 vless://ea3aea03-9b34-4e4f-b65a-c6845db78b46@80.74.24.31:443?security=reality&encryption=none&pbk=6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=stats.vk-portal.net&sid=3c6fc84d#Channel%20%3A%20%40Daily_Configs%20
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@34.253.222.125:443#@filembad
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.87.213:443#13802@proxy_online_net
 vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi.nepulsed.org&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8&fp=firefox#09%20%F0%9F%87%AB%F0%9F%87%AE%2012%20%E2%80%A2%20%D1%84%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%232%20%7C%20mega%20vpn%20%40vpnsmegabot
 vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@48.102.143.105:8443?encryption=none&security=reality&sni=chatgpt.com&fp=firefox&pbk=ToEUItAN5Af4NmizWY-S0D94mBxAf60mCxOa2Ogm33I&type=grpc&authority=&serviceName=api&mode=gun#@GiveVPN
