@@ -2,4 +2,3 @@ hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=
 hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=127.0.0.1#%F0%9F%87%AD%F0%9F%87%B0HK_30%7C454KB%2Fs%7CM003-260806
 anytls://0324fbc29561@a54ge.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#4Mohsen-0b4d31e19c
 anytls://2902c46c8493@56481.df6h451rh.xin:443/?insecure=1&sni=images.ctfassets.net&fp=chrome#4Mohsen-7d7ac52f06
-anytls://2902c46c8493@er8u54dh.df6h451rh.xin:443/?insecure=1&sni=px.ads.linkedin.com#4Kian-c39ea51a51
