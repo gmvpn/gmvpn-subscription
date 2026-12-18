@@ -1,4 +1,3 @@
-anytls://2902c46c8493@56481.df6h451rh.xin:443/?insecure=1&sni=images.ctfassets.net&fp=chrome#4Mohsen-7d7ac52f06
 hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=127.0.0.1#%F0%9F%87%AD%F0%9F%87%B0HK_33%7C229KB%2Fs%7CM003-260806
 {"log":{"disabled":false,"level":"warn","timestamp":true},"outbounds":[{"tag":"gm-backend-proxy","server":"a54ge.df6h451rh.xin","server_port":443,"type":"anytls","password":"0324fbc29561","tls":{"enabled":true,"server_name":"docs.microsoft.com","insecure":true,"utls":{"enabled":true,"fingerprint":"chrome"}}}],"route":{"final":"gm-backend-proxy"}}
 anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443/?insecure=1&sni=px.ads.linkedin.com&fp=chrome#4Jadi-845329b96e
