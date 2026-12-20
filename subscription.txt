@@ -28,6 +28,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@67.220.95.205:52014?flow=xtls-rprx-
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.106.176.28:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#US
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.218:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20206.6ms%20%E2%80%A2%20mrdevmohamed
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@23.154.136.150:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#US
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.141.189:19999?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_1367%7C1.1MB%2Fs%7CA004-260618
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.141.139:19999?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_415%7C1.2MB%2Fs%7CA004-260618
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.27:19999?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_1831%7C1.6MB%2Fs%7CF003-260618
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MENPTDZPUC9UUTR0RDZjL2htcmJlYzdRNjFnT0RPRXE2UW5XOW1yZ1NLND0@3.250.78.235:443#13943@proxy_online_net
