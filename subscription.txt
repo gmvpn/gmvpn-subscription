@@ -181,7 +181,6 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@50.3.39.52:52014?flow=xtls-rprx-vis
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.37:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20153.2ms%20%E2%80%A2%20mrdevmohamed
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.248.75:19999?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_1750%7C1.0MB%2Fs%7CA004-260618
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.95.143:19999?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_972%7C1.2MB%2Fs%7CA004-260618
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@47.77.202.107:443#%E2%9D%93Other_76%7C325KB%2Fs%7CB007-260618
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@50.3.39.61:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#US
 ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445?type=tcp&headerType=none#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20388.5ms%20%E2%80%A2%20mrdevmohamed
 vless://8d351be1-e2af-4d0d-84d2-0238b5c3382b@jp10.mtf.llc:443?&security=reality&flow=xtls-rprx-vision&pbk=xQ7dFzeZdkQcWLK9OOB-ukBxAyC188NknK2-V2aM0Ag&sid=0d05a12379880183&fp=chrome&sni=www.softbank.jp&type=tcp&headerType=none&host=www.softbank.jp&path=%2F#%E6%97%A5%E6%9C%AC_121623072
