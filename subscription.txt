@@ -23,6 +23,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@162.251.60.30:52014?flow=xtls-rprx-
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.7:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#US
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.111.38.60:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#US
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.64.138.190:19999?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_1329%7C1.2MB%2Fs%7CA004-260618
+vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?fp=random&path=%2F&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&security=reality&sid=bec997b2f7&sni=www.oracle.com&type=tcp#US
 ss://2022-blake3-chacha20-poly1305:kK4iTBF9SUDtvcm0HEneotBqAfF38wj6QR1Jdoj%2B4y8%3D@63.33.189.80:443?udp=1#%F0%9F%87%A9%F0%9F%87%AADE_155%7C521KB%2Fs%7CB007-260618
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.139:19999?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_440%7C1.5MB%2Fs%7CA004-260618
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.74:19999?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_1129%7C1.5MB%2Fs%7CA004-260618
