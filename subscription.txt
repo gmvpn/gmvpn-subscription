@@ -1,6 +1,6 @@
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.46.199:8080?udp=1#%F0%9F%87%AC%F0%9F%87%A7GB_65%7C524KB%2Fs%7CB004-260618
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@146.70.61.18:8080#@vpnclashfa
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.151.182.197:8080?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_92%7C11.7MB%2Fs%7CM003-260806
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@23.251.121.242:8080#@vpnclashfa
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.151.182.253:8080?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_26%7C5.3MB%2Fs%7CA004-260618
 vless://188bc6f1-36ea-490a-ae77-b652faeacc40@coughed-gongs.freevideochats.org:443?security=reality&type=xhttp&path=%2F&host=www.samsung.com&packetEncoding=xudp&sni=www.samsung.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&support-x25519mlkem768=true&mode=auto&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_2054%7C764KB%2Fs%7CM003-260806
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@23.251.121.242:8080#@vpnclashfa
