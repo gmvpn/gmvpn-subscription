@@ -1,2 +1,1 @@
 anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443?security=tls&type=tcp&packetEncoding=none&sni=72.249.200.68&sub_tag=B006-260618&udp=1&username=afacef5b14b6e315f63a996d&disable_sni=true#%F0%9F%87%BA%F0%9F%87%B8US_1588%7C741KB%2Fs%7CB006-260618
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMQ3Zwcy0xOTktMTY4LTEzNi0xOTMtYmFrODQ0Mw@49.51.39.148:443#US
