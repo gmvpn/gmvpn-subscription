@@ -1,3 +1,4 @@
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.142.161:8080?udp=1#%F0%9F%87%AC%F0%9F%87%A7GB_4%7C553KB%2Fs%7CA004-260618
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.79.198:8080?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_33%7C1.0MB%2Fs%7CA004-260618
 anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443?security=tls&type=tcp&packetEncoding=none&sni=72.249.200.68&sub_tag=M003-260806&udp=1&username=afacef5b14b6e315f63a996d#%F0%9F%87%BA%F0%9F%87%B8US_193%7C456KB%2Fs%7CM003-260806
 anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443?security=tls&type=tcp&headerType=none#4Kian-705f05560d
