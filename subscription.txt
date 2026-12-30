@@ -1,3 +1,5 @@
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.142.161:8080?udp=1#%F0%9F%87%AC%F0%9F%87%A7GB_4%7C553KB%2Fs%7CA004-260618
+hysteria2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443?insecure=1&obfs=salamander&obfs-password=c8827ab99e316c5bd414e21afa915ddf&sni=www.bing.com#🇭🇰
 trojan://XRFfRVHwDS9knO5G@178.157.60.192:8446?allowInsecure=1&sni=www.microsoft.com#%E6%97%A5%E6%9C%AC_123012067+L0
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.79.198:8080?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_33%7C1.0MB%2Fs%7CA004-260618
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@169.150.210.233:8080#@vpnclashfa
