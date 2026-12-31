@@ -1,14 +1,11 @@
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@169.150.210.233:8080#@vpnclashfa
-ss://YWVzLTI1Ni1jZmI6SEFWQWRFM25YaHFBNW5IcA==@185.135.86.175:9017?udp=1#%F0%9F%87%B1%F0%9F%87%BBLV_2%7C432KB%2Fs%7CM003-260806
+ss://YWVzLTI1Ni1jZmI6a1NQbXZ3ZEZ6R01NVzVwWQ==@185.135.86.175:9007?udp=1#%F0%9F%87%B1%F0%9F%87%BBLV_8%7C422KB%2Fs%7CM003-260806
 ss://YWVzLTI1Ni1jZmI6NDV4Z01nbTM4NnBqV2pUeA==@185.135.86.175:9082?udp=1#%F0%9F%87%B1%F0%9F%87%BBLV_1%7C400KB%2Fs%7CM003-260806
 {"log":{"disabled":false,"level":"warn","timestamp":true},"outbounds":[],"route":{},"endpoints":[{"type":"wireguard","tag":"gm-backend-wireguard","address":["10.80.6.226/32"],"private_key":"6HRFnEFbAXAU6xy59YI7Dr7fYU9IBRlgCd5AzFHJW1k=","peers":[{"address":"conf.awextr.ir","port":2120,"public_key":"yzjRAq+SPE26Rp2rkybxndiEJwn1IwOk4iBSTNAYgXw=","allowed_ips":["0.0.0.0/0"],"persistent_keepalive_interval":25}],"mtu":1280}],"dns":{"servers":[{"tag":"wg-dns-0","address":"udp://1.1.1.1","detour":"gm-backend-endpoint-selector"},{"tag":"wg-dns-1","address":"udp://8.8.8.8","detour":"gm-backend-endpoint-selector"}],"final":"wg-dns-0"}}
 {"log":{"disabled":false,"level":"warn","timestamp":true},"outbounds":[],"route":{},"endpoints":[{"type":"wireguard","tag":"gm-backend-wireguard","address":["10.81.6.226/32"],"private_key":"6HRFnEFbAXAU6xy59YI7Dr7fYU9IBRlgCd5AzFHJW1k=","peers":[{"address":"conf.awextr.ir","port":2122,"public_key":"vNQ3kcbmugS25+7sQu0/3ggfN2X77Cj65KTVShf171k=","allowed_ips":["0.0.0.0/0"],"persistent_keepalive_interval":25}],"mtu":1280}],"dns":{"servers":[{"tag":"wg-dns-0","address":"udp://1.1.1.1","detour":"gm-backend-endpoint-selector"},{"tag":"wg-dns-1","address":"udp://8.8.8.8","detour":"gm-backend-endpoint-selector"}],"final":"wg-dns-0"}}
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.142.161:8080?udp=1#%F0%9F%87%AC%F0%9F%87%A7GB_4%7C553KB%2Fs%7CA004-260618
-ss://YWVzLTI1Ni1jZmI6a1NQbXZ3ZEZ6R01NVzVwWQ==@185.135.86.175:9007?udp=1#%F0%9F%87%B1%F0%9F%87%BBLV_8%7C422KB%2Fs%7CM003-260806
 ss://YWVzLTI1Ni1jZmI6MzdaNFRGQ1loZnhjcGM5UQ==@185.135.86.175:9086?udp=1#%F0%9F%87%B1%F0%9F%87%BBLV_9%7C429KB%2Fs%7CM003-260806
+ss://YWVzLTI1Ni1jZmI6SEFWQWRFM25YaHFBNW5IcA==@185.135.86.175:9017?udp=1#%F0%9F%87%B1%F0%9F%87%BBLV_2%7C432KB%2Fs%7CM003-260806
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.155.57.51:8080?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_25%7C3.9MB%2Fs%7CM003-260806
+trojan://XRFfRVHwDS9knO5G@178.157.60.192:8446?allowInsecure=1&sni=www.microsoft.com#%E6%97%A5%E6%9C%AC_123012067+L0
 hysteria2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443?insecure=1&obfs=salamander&obfs-password=c8827ab99e316c5bd414e21afa915ddf&sni=www.bing.com#🇭🇰
 hysteria2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443/?insecure=1&obfs=salamander&obfs-password=c8827ab99e316c5bd414e21afa915ddf&sni=www.bing.com#%F0%9F%94%B593@oneclickvpnkeys
-trojan://XRFfRVHwDS9knO5G@178.157.60.192:8446?allowInsecure=1&sni=www.microsoft.com#%E6%97%A5%E6%9C%AC_123012067+L0
 https://185.140.209.235:443?sni=482c8436a1f7c908b48a1757abb5dd79-ce85c45206570905.apache-iv.com#%F0%9F%8E%8511@oneclickvpnkeys
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.79.198:8080?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_33%7C1.0MB%2Fs%7CA004-260618
