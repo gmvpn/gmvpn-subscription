@@ -1,14 +1,14 @@
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@169.150.210.233:8080#@vpnclashfa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppRHRHU0h2RzJpYTJwYUVDNjFyUXJTam5LVzlhYzUtag==@fnq1.sublinkplas.ir:53731#FI
 ss://YWVzLTI1Ni1jZmI6SEFWQWRFM25YaHFBNW5IcA==@185.135.86.175:9017?udp=1#%F0%9F%87%B1%F0%9F%87%BBLV_2%7C432KB%2Fs%7CM003-260806
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.142.161:8080?udp=1#%F0%9F%87%AC%F0%9F%87%A7GB_4%7C553KB%2Fs%7CA004-260618
 hysteria2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443/?insecure=1&obfs=salamander&obfs-password=c8827ab99e316c5bd414e21afa915ddf&sni=www.bing.com#%F0%9F%94%B593@oneclickvpnkeys
 hysteria2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443?insecure=1&obfs=salamander&obfs-password=c8827ab99e316c5bd414e21afa915ddf&sni=www.bing.com#🇭🇰
 hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=152.32.254.68#ᴛᴇʟᴇɢʀᴀᴍ
+trojan://XRFfRVHwDS9knO5G@178.157.60.192:8446?allowInsecure=1&sni=www.microsoft.com#%E6%97%A5%E6%9C%AC_123012067+L0
 hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=127.0.0.1#%F0%9F%87%AD%F0%9F%87%B0HK_28%7C543KB%2Fs%7CM003-260806
 https://185.140.209.235:443?sni=482c8436a1f7c908b48a1757abb5dd79-ce85c45206570905.apache-iv.com#%F0%9F%8E%8511@oneclickvpnkeys
 trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?allowInsecure=1&fp=chrome#%F0%9F%93%B6100@oneclickvpnkeys
-trojan://XRFfRVHwDS9knO5G@178.157.60.192:8446?allowInsecure=1&sni=www.microsoft.com#%E6%97%A5%E6%9C%AC_123012067+L0
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.79.198:8080?udp=1#%F0%9F%87%BA%F0%9F%87%B8US_33%7C1.0MB%2Fs%7CA004-260618
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@169.150.210.233:8080#@vpnclashfa
 ss://YWVzLTI1Ni1jZmI6MzdaNFRGQ1loZnhjcGM5UQ==@185.135.86.175:9086?udp=1#%F0%9F%87%B1%F0%9F%87%BBLV_9%7C429KB%2Fs%7CM003-260806
 ss://YWVzLTI1Ni1jZmI6a1NQbXZ3ZEZ6R01NVzVwWQ==@185.135.86.175:9007?udp=1#%F0%9F%87%B1%F0%9F%87%BBLV_8%7C422KB%2Fs%7CM003-260806
